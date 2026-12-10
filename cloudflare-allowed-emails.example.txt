@@ -1,0 +1,10 @@
+# Private beta: copy this file to "cloudflare-allowed-emails.txt" and list who may open AFTERTONE.
+# One entry per line. Lines starting with # are ignored.
+# Visitors type their email and receive a one-time PIN from Cloudflare before they see AFTERTONE.
+#
+# Single people:
+teman1@gmail.com
+teman2@yahoo.com
+#
+# A whole domain (everyone with an address at that domain):
+# *@kampusku.ac.id

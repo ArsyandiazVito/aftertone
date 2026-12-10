@@ -1,0 +1,12 @@
+# Fallback for shared hosting where the domain cannot point at /public.
+# Everything is routed into /public and sensitive files are never served.
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(\.env|\.git|composer\.(json|lock)|artisan|storage|vendor|app|bootstrap|config|database|resources|routes|tests|tools|.*\.(bat|ps1|md))(/|$) - [F,L,NC]
+    RewriteCond %{REQUEST_URI} !^/public/
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
+
+<FilesMatch "^\.">
+    Require all denied
+</FilesMatch>
