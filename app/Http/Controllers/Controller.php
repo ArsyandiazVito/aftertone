@@ -15,11 +15,6 @@ abstract class Controller
         return collect($tracks)->map(fn ($t) => $t->toPlayer($liked))->values()->all();
     }
 
-    protected function liked(): array
-    {
-        return auth()->check() ? Boot::likedIds(auth()->user()) : [];
-    }
-
     protected function flash(string $message): void
     {
         session()->flash('status', $message);
