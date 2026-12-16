@@ -1,2 +1,12 @@
+# Only link-preview crawlers may read the demo; everything else stays blocked.
+User-agent: LinkedInBot
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
 User-agent: *
 Disallow: /
